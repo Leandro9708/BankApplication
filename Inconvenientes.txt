@@ -1,0 +1,10 @@
+Saludos
+Comparto el proyecto completo para su evaluación. Quisiera comentar algunos inconvenientes técnicos que surgieron durante el proceso, ajenos a la lógica del código.
+
+La herramienta EchoAPI no estuvo involucrada directamente en las pruebas, pues el entorno embebido de desarrollo que provee la plataforma no me permitió ejecutar la herramienta correctamente. Por esa razón, tomé el proyecto y lo ejecuté localmente fuera de la plataforma, utilizando Postman para realizar las pruebas manuales. La colección de pruebas fue armada directamente desde Postman, replicando los endpoints y escenarios esperados.
+
+Durante la validación, noté que algunas pruebas esperaban respuestas HTTP específicas (como 404 NOT_FOUND en casos de recursos inexistentes), pero no las reconocían correctamente, incluso cuando la API las estaba devolviendo como corresponde. Esto generó errores en la evaluación automática, aunque el comportamiento de la aplicación era funcionalmente correcto. El manejo de errores está implementado mediante excepciones personalizadas y un @ControllerAdvice global, siguiendo buenas prácticas en Spring Boot.
+
+A pesar de estos detalles, el proyecto está completo, estructurado por capas, con validaciones y manejo de errores.
+
+Gracias por su tiempo y quedo atento a cualquier observación.
